@@ -1,0 +1,25 @@
+{
+  "name": "suno-lambda",
+  "version": "1.0.0",
+  "description": "Suno Audio Automation on AWS Lambda",
+  "license": "ISC",
+  "type": "module",
+  "main": "lambda.js",
+  "scripts": {
+    "dev": "nodemon index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@vendia/serverless-express": "^4.12.6",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "node-fetch": "^3.3.2",
+    "puppeteer-real-browser": "^1.4.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
